@@ -30,7 +30,7 @@
 - [[软件测试报告/用户验收测试|用户验收测试]]
 
 ## 📎 其他文档
-- [[其他文档/gitguide|gitguide]]
+- [[其他文档/git guidelines|git guidelines]]
 - [[其他文档/admin|admin]]
 
 
