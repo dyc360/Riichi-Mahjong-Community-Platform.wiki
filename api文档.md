@@ -1,3 +1,5 @@
+api文档也可以通过访问/api/schema/swagger-ui/获得
+
 ---
 title: API v0.0.0
 language_tabs:
